@@ -1,0 +1,14 @@
+{
+  "name": "@video-editor/scene-planner",
+  "version": "1.0.0",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@video-editor/schema": "*",
+    "@video-editor/ai": "*",
+    "@video-editor/media-core": "*"
+  }
+}
