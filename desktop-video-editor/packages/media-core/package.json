@@ -1,0 +1,17 @@
+{
+  "name": "@video-editor/media-core",
+  "version": "1.0.0",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@video-editor/schema": "*",
+    "fluent-ffmpeg": "^2.1.2",
+    "wav": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/fluent-ffmpeg": "^2.1.24"
+  }
+}

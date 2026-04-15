@@ -1,24 +1,91 @@
+```
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+.yarn-cache/
+
+# Build outputs
+dist/
+build/
+coverage/
+target/
+out/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
 # Logs
-logs
 *.log
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.Python
+
+# Node.js specific
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# Compressed archives
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# Desktop video editor specific build artifacts
+desktop-video-editor/dist/
+desktop-video-editor/build/
+desktop-video-editor/node_modules/
+desktop-video-editor/.env
+desktop-video-editor/*.log
+desktop-video-editor/coverage/
+desktop-video-editor/htmlcov/
+desktop-video-editor/.coverage
+desktop-video-editor/__pycache__/
+desktop-video-editor/**/*.pyc
+desktop-video-editor/**/*.pyo
+desktop-video-editor/**/*.pyd
+desktop-video-editor/.pytest_cache/
+desktop-video-editor/.mypy_cache/
+desktop-video-editor/.vscode/
+desktop-video-editor/.idea/
+desktop-video-editor/*.tmp
+desktop-video-editor/*.swp
+desktop-video-editor/*.swo
+desktop-video-editor/desktop-video-editor.tar.gz.b64
+```
